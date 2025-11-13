@@ -1,0 +1,16 @@
+{
+  "name": "nakama-server",
+  "version": "1.0.0",
+  "description": "Nakama tic-tac-toe by Anthony",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "echo 'Use Nakama Docker to run backend modules.'"
+  },
+  "dependencies": {
+    "nakama-runtime": "github:heroiclabs/nakama-common#master"
+  },
+  "devDependencies": {
+    "typescript": "^4.5.4"
+  }
+}

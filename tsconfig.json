@@ -1,0 +1,12 @@
+{
+  "files": ["./main.ts", "./match_handler.ts", "./match_rpc.ts"],
+  "compilerOptions": {
+    "target": "es5",
+    "outFile": "./build/index.js",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "typeRoots": ["./node_modules"]
+  }
+}
